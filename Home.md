@@ -11,3 +11,11 @@ Kus seda kasutatakse:
 *  valitsuse tellimuste, meditsiini, finantsvaldkonna puhul, kus dokumentatsioon ja eeskirjad on olulised
 *  väikeste projektide puhul, mille elutsükkel on lühike.
 ![](https://qaevolution.ru/wp-content/uploads/2016/01/2-optimized.png)
+
+**Waterfall** etapid:
+ 1. Nõuete kogumine
+ 2. Projekteerimine
+ 3. Rakendamine
+ 4. Testimine
+ 5. Rakendamine
+ 6. Hooldus
