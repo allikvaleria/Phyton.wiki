@@ -1,11 +1,11 @@
 # Tunni eesmärk:
-Eesmärk on tutvuda erinevate tarkvaraarendusmeetoditega **iteratiivne **ja **inkrementaalse **lähenemise ning Waterfall meetodiga.
+Eesmärk on tutvuda erinevate tarkvaraarendusmeetoditega **iteratiivne** ja **inkrementaalse** lähenemise ning Waterfall meetodiga.
 
 Teoreetiline osa:
 Tarkvarasüsteemide ja toodete integreerimine on andmevahetus süsteemide vahel koos võimaliku hilisema töötlemisega.
 
 # Tunni2 eesmärk
-**Waterfall **on traditsiooniline, kaskaadiline tarkvaraarendusmeetod, mille puhul iga järgmine etapp algab alles pärast eelmise etapi lõpetamist.
+**Waterfall** on traditsiooniline, kaskaadiline tarkvaraarendusmeetod, mille puhul iga järgmine etapp algab alles pärast eelmise etapi lõpetamist.
 Kus seda kasutatakse:
 *  projektides, mille nõuded on täpselt määratletud ja ei muutu
 *  valitsuse tellimuste, meditsiini, finantsvaldkonna puhul, kus dokumentatsioon ja eeskirjad on olulised
