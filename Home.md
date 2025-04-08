@@ -25,6 +25,7 @@ Kus seda kasutatakse:
  - Selge struktuur ja dokumentatsioon
  - Mugav fikseeritud eelarvete ja tähtaegade puhul
  - Hea kogenud meeskondadele
+
 **Miinused:**
  - Ei ole paindlik: raske teha muudatusi hilisemates etappides
  - Vigade parandamine varajases etapis on kallis
