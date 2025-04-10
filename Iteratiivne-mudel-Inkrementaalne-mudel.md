@@ -52,3 +52,13 @@ Näide: Arendatakse sisuhaldussüsteemi (CMS). Esimene juurdekasv võib sisaldad
 ### Puudused
 * Integratsiooniprobleemid: Kuna iga sammu arendatakse eraldi, võib olla raske integreerida erinevaid samme lõpptootesse.
 * Muutuvad nõuded: arendusprotsessi käigus võivad ilmneda uued nõuded, mis raskendab muudatuste kontrollimist projektis.
+
+### Võrdlus: Iteratiivne vs Inkrementaalne mudel
+
+| Omadus                  | Iteratiivne mudel                               | Inkrementaalne mudel                              |
+|-----------------------------|-----------------------------------------------------|-----------------------------------------------------|
+| Lähenemine               | Tsükliline (sammude kordamine)                      | Kasvav (järkjärguline lisamine)                      |
+| Tagasiside sagedus       | Kõrge, iga tsükli järel                              | Madalam, iga inkremendi järel                         |
+| Sobivus projekti tüübi järgi | Projektid, mis vajavad kiiret kohanemist ja pidevat täiustamist | Projektid, kus funktsionaalsus lisandub samm-sammult |
+| Riskide juhtimine        | Madal risk, kuna iga tsükkel on sõltumatu            | Riskid võivad suureneda, kuna iga inkrement lisab uusi komponente |
+| Funktsionaalsuse valmimise järjekord | Funktsionaalsus areneb iga tsükli jooksul     | Funktsionaalsus lisandub inkremente kaupa            |
