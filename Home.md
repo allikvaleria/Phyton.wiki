@@ -31,3 +31,4 @@ Kus seda kasutatakse:
  - Vigade parandamine varajases etapis on kallis
  - Klient näeb tulemust alles lõpus
  - Ebatõhus määratlemata nõuete puhul.
+
