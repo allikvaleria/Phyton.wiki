@@ -21,77 +21,53 @@ The use of VUCA analysis allows project managers and teams to assess the environ
 
 ### **Agile Core Principles:**
 
-1. **Customer satisfaction through early and continuous delivery**.
-    
-    Agile's first priority is to satisfy customer needs through early and continuous software delivery. This allows for quick feedback and better ROI (Return on Investment).
-    
-    **Example:** The e-shop is updated every few weeks, adding small enhancements to the user experience so that customers can immediately enjoy improved functionality and provide feedback.
+1. **Customer satisfaction through continuous delivery**  
+   Agile prioritizes meeting customer needs by delivering software early and continuously, allowing for prompt feedback and better ROI.  
+   *Example:* An e-shop receives regular updates, improving the user experience with each release and gathering customer feedback.
 
-2. **Welcome changes even at a late stage of development**
-    
-    Agile teams are ready to embrace change late in the development process to deliver value and competitive advantage to the customer.
-    
-    **Example:** The team quickly adapts the plan to incorporate these changes, for example by improving the user experience of the website.
-    
-3. **Frequent delivery of value**
-    
-    Agile teams deliver value frequently, preferably in short cycles, to reduce planning time and increase development speed.
-    
-    **Example:** When developing a new mobile app, new features are added every few weeks so that users can constantly try something new, avoiding releasing a major update all at once.
-    
-4. **Developing projects across cross-organisational teams**.
-    
-    Agile supports collaboration between cross-functional teams to facilitate communication and ensure a smooth development process.
-    
-    **Example:** Marketing and development teams meet daily to discuss ongoing campaigns and new features to ensure a coherent approach and that development supports the marketing strategy.
+2. **Embrace changes, even late in development**  
+   Agile teams are flexible and open to changes, even at late stages, to deliver more value to customers.  
+   *Example:* The team quickly adjusts the plan to improve the website’s user experience based on new requirements.
 
-5. **Build projects around motivated people**
-    
-    The success of a project depends on the motivation and trust of the team. Gives the team the freedom and confidence to make decisions independently.
-    
-    **Example:** A team is made up of professionals working independently, trusted to make decisions to achieve the best quality work without constant supervision.
-    
-6. **The most effective communication is face to face**.
-    
-    According to the Agile Principle, the fastest and most efficient way of communicating information is face-to-face communication, or a rapid communication channel.
-    
-    **Example:** The remote team uses video meetings on a daily basis to discuss problems and quick decisions in a similar way to face-to-face communication, avoiding lengthy email exchanges.
-    
-7. **Working software is a measure of success**.
-    
-    Development performance is measured by working software, not by deadlines or bug fixes.
-    
-    **Example:** The mobile app team is primarily focused on making sure that every feature is usable and works well, regardless of how much time and resources it takes to build.
+3. **Frequent value delivery**  
+   Agile teams deliver value in short, frequent cycles to reduce planning time and increase development speed.  
+   *Example:* New features for a mobile app are rolled out every few weeks, so users can enjoy new updates regularly.
 
-8. **Late working speed**
-    
-    Agile processes support a steady pace of work to avoid overload and ensure continuous improvement.
-    
-    **Example:** The development team aims to maintain a steady pace of work, avoiding overload and ensuring that each employee gets enough rest to support long-term productivity.
-    
-9. **Continuous attention to technical quality and good design**.
-    
-    Quality engineering and design make development more sustainable and flexible.
-    
-    **Example:** A software development company prioritises code quality control to keep the project well structured, which facilitates error prevention and subsequent development.
-    
-10. **Speed is important**
-    
-    Simplicity focuses on maximising the amount of work required by avoiding unnecessary components.
-    
-    **Example:** Projects are planned in such a way that unnecessary complexity is not added to each feature, but the focus is on what is important - for example, in an e-shop, only basic information is displayed to customers, avoiding unnecessary detail.
-    
-11. **Self-managed teams create the most value**.
-    
-    Empowered, motivated teams deliver the most value to customers.
-    
-    **Example:** The development team autonomously decides on the additional features of the project because they best understand the client's needs and are therefore able to deliver the most value.
+4. **Collaboration across cross-functional teams**  
+   Agile encourages collaboration between teams to ensure smooth development and clear communication.  
+   *Example:* Marketing and development teams meet daily to align on campaigns and features, ensuring coherence in their strategies.
 
-12. **Continuous reflection and adaptation**.
-    
-    Agile teams regularly reflect on their work and adapt the process to improve efficiency.
-    
-    **Example:** After each development project, the team evaluates its work, analyses what could be done better and adjusts the processes for the next project to avoid previous mistakes.
+5. **Motivated teams are key to success**  
+   Project success depends on the motivation and trust of the team, giving them the freedom to make decisions.  
+   *Example:* A team of professionals works independently, trusted to make decisions that lead to high-quality results.
+
+6. **Face-to-face communication is most effective**  
+   The fastest and most efficient way to communicate is through direct interaction or quick communication channels.  
+   *Example:* Remote teams use daily video calls to solve problems and make decisions, replacing lengthy email chains.
+
+7. **Working software as a measure of success**  
+   The success of development is measured by the functionality of the software, not deadlines or bug counts.  
+   *Example:* The mobile app team focuses on delivering a usable product, ensuring every feature works well.
+
+8. **Maintain a sustainable work pace**  
+   Agile processes support a steady work pace, avoiding overload while promoting continuous improvement.  
+   *Example:* The team works at a consistent pace, ensuring no one is overworked and everyone can sustain long-term productivity.
+
+9. **Focus on technical quality and design**  
+   Ensuring quality in engineering and design makes development more sustainable and adaptable.  
+   *Example:* The development team ensures code quality to maintain project structure, preventing errors and aiding future updates.
+
+10. **Simplicity and speed**  
+   Agile prioritizes simplicity, aiming to do only what is necessary and avoiding unnecessary features.  
+   *Example:* An e-shop focuses on displaying only essential product details to avoid clutter and complexity.
+
+11. **Self-managed teams add the most value**  
+   Empowered teams create the most value by making decisions that align with customer needs.  
+   *Example:* The development team independently determines the next features, as they best understand the client’s needs.
+
+12. **Continuous reflection and adaptation**  
+   Agile teams regularly reflect on their work to identify areas for improvement and adapt their processes.  
+   *Example:* After each project, the team evaluates their performance, identifying lessons to enhance future work.
     
 # Flexible methodologies vs Traditional methodologies
 
