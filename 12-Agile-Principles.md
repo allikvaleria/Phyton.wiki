@@ -97,7 +97,7 @@ The Agile Manifesto was created in 2001 to provide developers with a more flexib
     
     **Example:** Projects are planned in such a way that unnecessary complexity is not added to each feature, but the focus is on what is important - for example, in an e-shop, only basic information is displayed to customers, avoiding unnecessary detail.
     
-11. ** Self-managed teams create the most value**.
+11. **Self-managed teams create the most value**.
     
     Empowered, motivated teams deliver the most value to customers.
     
