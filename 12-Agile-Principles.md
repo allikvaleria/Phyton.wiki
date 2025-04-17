@@ -6,18 +6,12 @@
 
 **VUCA** is an acronym that stands for Volatility, Uncertainty, Complexity, and Ambiguity. It represents the challenging and unpredictable conditions that are common in many modern project environments, especially in a rapidly changing world. Here’s a breakdown of each term in the VUCA framework:
 
-- **Volatility** - The environment changes rapidly and unexpectedly.
-    - Example: There are large fluctuations in the price of raw materials or new technologies emerge that change the whole market.
-    - Adaptation: Preparedness and rapid response.
-- **Uncertainty** - Forecasting the future is difficult and changes come unexpectedly.
-    - Example: In projects, there is uncertainty about how the end result will meet customer needs.
-    - Adaptability: Flexible strategies and readiness for change.
-- **Complexity** - Projects are affected by a variety of complex factors that are interrelated.
-    - Example: An international project involves many different teams, technologies and cultural factors.
-    - Adaptability: Systems thinking and the ability to manage multiple dependencies.
-- **Embiguity** - Many aspects are not clearly defined or are ambiguous.
-    - Example: There is ambiguity in a project as to which technology is the most appropriate solution.
-    - Adaptation: Testing, experimental approach and continuous feedback.
+Element | Description | Example | Adaptation
+-- | -- | -- | --
+Volatility | The environment changes rapidly and unexpectedly. | The price of raw materials fluctuates, or new technologies emerge, shifting the market landscape. | Preparedness through contingency plans, quick responses, and continuous monitoring of changes.
+Uncertainty | Forecasting the future is difficult, and changes occur unexpectedly. | In projects, there’s uncertainty about whether the end result will meet customer needs. | Flexible strategies, incremental planning, and a mindset of continuous learning and adaptation.
+Complexity | Projects are influenced by many interrelated factors that are hard to manage simultaneously. | An international project involves multiple teams, technologies, and cultural factors. | Systems thinking, managing dependencies, prioritizing tasks, and ensuring effective coordination.
+Ambiguity | Key aspects are unclear, and situations can be interpreted in multiple ways. | Ambiguity about the most appropriate technology solution for a project. | Experimental approach, small-scale tests, iterative feedback loops, and flexible decision-making.
 
 **1.2 VUCA Importance of Working in the World**
 
