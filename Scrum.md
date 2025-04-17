@@ -4,7 +4,7 @@
 
 ## **Theoretical Part:**
 
-**Scrum** is a lightweight agile framework that describes a set of values, tools, and techniques to help teams structure and manage their work to generate value. Its official definition can be found in the [Scrum Guide](https://scrumguides.org/) (written by the creators of Scrum), but in a nutshell, it uses an iterative, incremental approach when delivering products to optimise predictability and control risk. 
+**Scrum** is a lightweight agile framework that describes a set of values, tools, and techniques to help teams structure and manage their work to generate value. Its official definition can be found in the [Scrum Guide](https://www.pm-partners.com.au/insights/the-agile-journey-a-scrum-overview/) (written by the creators of Scrum), but in a nutshell, it uses an iterative, incremental approach when delivering products to optimise predictability and control risk. 
 
 In practice, this sees a small cross-functional team – the Scrum team – working collaboratively on bite-sized pieces of work at a time. Each piece is completed within a time-boxed period known as a ‘sprint’, with a focus on learning and improving along the way.  
 
