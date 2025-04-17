@@ -57,7 +57,7 @@ Example: A content management system (CMS) is being developed. The first increme
 
 ### Comparison: iterative vs incremental model
 
-**Characteristic ** | **Iterative Model** | **Incremental Model**
+**Characteristic** | **Iterative Model** | **Incremental Model**
 -- | -- | --
 Approach | Cyclical (repetition of steps) | Growing (gradual addition)
 Feedback Frequency | High, after each cycle | Lower, after each increment
