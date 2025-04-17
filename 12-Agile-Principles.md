@@ -8,10 +8,10 @@
 
 Element | Description | Example | Adaptation
 -- | -- | -- | --
-Volatility | The environment changes rapidly and unexpectedly. | The price of raw materials fluctuates, or new technologies emerge, shifting the market landscape. | Preparedness through contingency plans, quick responses, and continuous monitoring of changes.
-Uncertainty | Forecasting the future is difficult, and changes occur unexpectedly. | In projects, there’s uncertainty about whether the end result will meet customer needs. | Flexible strategies, incremental planning, and a mindset of continuous learning and adaptation.
-Complexity | Projects are influenced by many interrelated factors that are hard to manage simultaneously. | An international project involves multiple teams, technologies, and cultural factors. | Systems thinking, managing dependencies, prioritizing tasks, and ensuring effective coordination.
-Ambiguity | Key aspects are unclear, and situations can be interpreted in multiple ways. | Ambiguity about the most appropriate technology solution for a project. | Experimental approach, small-scale tests, iterative feedback loops, and flexible decision-making.
+**Volatility** | The environment changes rapidly and unexpectedly. | The price of raw materials fluctuates, or new technologies emerge, shifting the market landscape. | Preparedness through contingency plans, quick responses, and continuous monitoring of changes.
+**Uncertainty** | Forecasting the future is difficult, and changes occur unexpectedly. | In projects, there’s uncertainty about whether the end result will meet customer needs. | Flexible strategies, incremental planning, and a mindset of continuous learning and adaptation.
+**Complexity** | Projects are influenced by many interrelated factors that are hard to manage simultaneously. | An international project involves multiple teams, technologies, and cultural factors. | Systems thinking, managing dependencies, prioritizing tasks, and ensuring effective coordination.
+**Ambiguity** | Key aspects are unclear, and situations can be interpreted in multiple ways. | Ambiguity about the most appropriate technology solution for a project. | Experimental approach, small-scale tests, iterative feedback loops, and flexible decision-making.
 
 **1.2 VUCA Importance of Working in the World**
 
