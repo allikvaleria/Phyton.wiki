@@ -41,6 +41,71 @@ The Agile Manifesto was created in 2001 to provide developers with a more flexib
     
     Agile's first priority is to satisfy customer needs through early and continuous software delivery. This allows for quick feedback and better ROI (Return on Investment).
     
-    **Example:**
+    **Example:** The e-shop is updated every few weeks, adding small enhancements to the user experience so that customers can immediately enjoy improved functionality and provide feedback.
+
+2. **Welcome changes even at a late stage of development**
     
-    The e-shop is updated every few weeks, adding small enhancements to the user experience so that customers can immediately enjoy improved functionality and provide feedback.
+    Agile teams are ready to embrace change late in the development process to deliver value and competitive advantage to the customer.
+    
+    **Example:** The team quickly adapts the plan to incorporate these changes, for example by improving the user experience of the website.
+    
+3. **Frequent delivery of value**
+    
+    Agile teams deliver value frequently, preferably in short cycles, to reduce planning time and increase development speed.
+    
+    **Example:** When developing a new mobile app, new features are added every few weeks so that users can constantly try something new, avoiding releasing a major update all at once.
+    
+4. **Developing projects across cross-organisational teams**.
+    
+    Agile supports collaboration between cross-functional teams to facilitate communication and ensure a smooth development process.
+    
+    **Example:** Marketing and development teams meet daily to discuss ongoing campaigns and new features to ensure a coherent approach and that development supports the marketing strategy.
+
+5. **Build projects around motivated people**
+    
+    The success of a project depends on the motivation and trust of the team. Gives the team the freedom and confidence to make decisions independently.
+    
+    **Example:** A team is made up of professionals working independently, trusted to make decisions to achieve the best quality work without constant supervision.
+    
+6. **The most effective communication is face to face**.
+    
+    According to the Agile Principle, the fastest and most efficient way of communicating information is face-to-face communication, or a rapid communication channel.
+    
+    **Example:** The remote team uses video meetings on a daily basis to discuss problems and quick decisions in a similar way to face-to-face communication, avoiding lengthy email exchanges.
+    
+7. **Working software is a measure of success**.
+    
+    Development performance is measured by working software, not by deadlines or bug fixes.
+    
+    **Example:** The mobile app team is primarily focused on making sure that every feature is usable and works well, regardless of how much time and resources it takes to build.
+
+8. **Late working speed**
+    
+    Agile processes support a steady pace of work to avoid overload and ensure continuous improvement.
+    
+    **Example:** The development team aims to maintain a steady pace of work, avoiding overload and ensuring that each employee gets enough rest to support long-term productivity.
+    
+9. **Continuous attention to technical quality and good design**.
+    
+    Quality engineering and design make development more sustainable and flexible.
+    
+    **Example:** A software development company prioritises code quality control to keep the project well structured, which facilitates error prevention and subsequent development.
+    
+10. **Speed is important**
+    
+    Simplicity focuses on maximising the amount of work required by avoiding unnecessary components.
+    
+    **Example:** Projects are planned in such a way that unnecessary complexity is not added to each feature, but the focus is on what is important - for example, in an e-shop, only basic information is displayed to customers, avoiding unnecessary detail.
+    
+11. ** Self-managed teams create the most value**.
+    
+    Empowered, motivated teams deliver the most value to customers.
+    
+    **Example:** The development team autonomously decides on the additional features of the project because they best understand the client's needs and are therefore able to deliver the most value.
+
+12. **Continuous reflection and adaptation**.
+    
+    Agile teams regularly reflect on their work and adapt the process to improve efficiency.
+    
+    **Example:** After each development project, the team evaluates its work, analyses what could be done better and adjusts the processes for the next project to avoid previous mistakes.
+    
