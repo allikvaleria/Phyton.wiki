@@ -29,10 +29,6 @@ The use of VUCA analysis allows project managers and teams to assess the environ
 
 ## **The 12 Principles of Agile**
 
-### **Agile Manifesto and 12 Principles**
-
-The Agile Manifesto was created in 2001 to provide developers with a more flexible and customer-centric approach. The Agile Principles help development teams respond faster to change and focus on early value delivery.
-
 ### **Agile Core Principles:**
 
 1. **Customer satisfaction through early and continuous delivery**.
