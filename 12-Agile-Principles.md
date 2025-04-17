@@ -35,8 +35,6 @@ The Agile Manifesto was created in 2001 to provide developers with a more flexib
 
 ### **Agile Core Principles:**
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/6605c1bd-6614-4c73-a428-947ec2fe6a61/07dccb0d-e4f5-4a73-8635-1cebf749fc45/image.png)
-
 1. **Customer satisfaction through early and continuous delivery**.
     
     Agile's first priority is to satisfy customer needs through early and continuous software delivery. This allows for quick feedback and better ROI (Return on Investment).
@@ -111,17 +109,12 @@ The Agile Manifesto was created in 2001 to provide developers with a more flexib
     
 # Flexible methodologies vs Traditional methodologies
 
-### Flexible methodologies
+**Characteristic** | **Flexible Methodologies** | **Traditional Methodologies**
+-- | -- | --
+Adaptability | Highly adaptable, allowing quick changes during the project | Follows a fixed sequence, less adaptable to changes
+Customer Engagement | Close collaboration with customers throughout the project | Customer involvement is mainly at the beginning
+Development Process | Iterative, broken into small cycles with frequent feedback | Linear, with planning at the beginning and phased implementation
+Team Dynamics | Emphasis on self-regulation, collaboration, and flexibility | Hierarchical organization, with a clear division of roles
 
-- **Adaptability**: Flexible methodologies are adaptable and allow changes to be introduced quickly in a project.
-- **Customer engagement**: Close collaboration with customers ensures that the development process meets their needs and expectations.
-- **Iterative development**: The project is broken down into small iterations that allow frequent feedback and continuous product improvement.
-- **Team dynamics**: Emphasis on team self-regulation and collaboration rather than following a rigid hierarchy.
 
-### Traditional Methodologies
-
-- **Flexible structure**: Process follows a fixed sequence of steps from requirements to testing and release.
-- **Customer involvement**: Customer is mainly involved at the beginning of the project, changes are more difficult to introduce.
-- **Linear development**: Project planning takes place at the beginning and is followed by phased implementation.
-- **Hierarchical team organisation**: Clear division of roles and continuity, less flexibility at team level.
 
