@@ -30,15 +30,14 @@ Where it is used:
 6. **Maintenance (Ongoing Support and Updates)**  
    The maintenance phase involves supporting the system after it has been deployed. This phase includes fixing any post-launch issues, updating the system with new features, or making necessary adjustments based on user feedback. It ensures that the system continues to perform well over time and remains aligned with user needs and technological advancements.
 
-**Pros:**
- - Simple and straightforward
- - Clear structure and documentation
- - Convenient fixed budgets and deadlines
- - Good for experienced teams
+## The pros and cons of the Waterfall model:
 
-**Cons:**
- - Not flexible: difficult to make changes at later stages
- - Costly to correct errors at an early stage
- - Client only sees the result at the end
- - Inefficient for undefined requirements
+**Pros** | **Cons**
+-- | --
+Simple and straightforward | Not flexible: difficult to make changes at later stages
+Clear structure and documentation | Costly to correct errors at an early stage
+Convenient fixed budgets and deadlines | Client only sees the result at the end
+Good for experienced teams | Inefficient for undefined or evolving requirements
+
+
 
