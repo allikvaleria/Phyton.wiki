@@ -39,7 +39,7 @@ Scrum’s structure is built to promote flexibility, transparency, and constant 
 
 # Introduction to Agile Sprints
 
-Agile Sprints are a core concept in Agile project management, particularly within frameworks like Scrum. An Agile Sprint is a fixed, time-boxed period during which a specific set of tasks or user stories is worked on and completed by the Agile team. The goal of a Sprint is to create a potentially shippable product increment — a working piece of software, or another deliverable, that adds value to the project.
+**Agile Sprints** are a core concept in Agile project management, particularly within frameworks like Scrum. An Agile Sprint is a fixed, time-boxed period during which a specific set of tasks or user stories is worked on and completed by the Agile team. The goal of a Sprint is to create a potentially shippable product increment — a working piece of software, or another deliverable, that adds value to the project.
 
 Benefit | Description
 -- | --
