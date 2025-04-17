@@ -60,7 +60,7 @@ Focus | The time-boxing aspect of Sprints helps the team stay focused on deliver
 
 **Planning Poker** is a popular estimation technique used in Agile methodologies, particularly in Scrum, to estimate the effort or complexity of tasks or user stories. It helps the team reach a consensus on how much effort a particular task will require, ensuring that all team members contribute their insights.
 
-## **How Planning Poker Works:**
+# **How Planning Poker Works:**
 
 1. **Participants**: All team members, typically the Development Team, participate in the estimation session.
   
@@ -75,4 +75,4 @@ Focus | The time-boxing aspect of Sprints helps the team stay focused on deliver
 
 4. **Consensus**: The goal is to find a reasonable estimate, often through discussion and comparison of different perspectives, ensuring everyone understands the task’s complexity.
 
-
+![](https://images.prismic.io/superpupertest/Z3ppVZbqstJ99DMO_scrum-framework.png?auto=format,compress&dpr=3)
