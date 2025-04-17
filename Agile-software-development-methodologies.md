@@ -1,34 +1,34 @@
-# Tunni eesmärk:
-Eesmärk on tutvuda erinevate tarkvaraarendusmeetoditega **iteratiivne** ja **inkrementaalse** lähenemise ning Waterfall meetodiga.
+# The aim of the lesson:
+The aim is to familiarise you with the different software development methods **iterative** and **incremental** approach and the Waterfall method.
 
-Teoreetiline osa:
-Tarkvarasüsteemide ja toodete integreerimine on andmevahetus süsteemide vahel koos võimaliku hilisema töötlemisega.
+The theoretical part:
+The integration of software systems and products is the exchange of data between systems with possible subsequent processing.
 
-# Tunni2 eesmärk
-**Waterfall** on traditsiooniline, kaskaadiline tarkvaraarendusmeetod, mille puhul iga järgmine etapp algab alles pärast eelmise etapi lõpetamist.
-Kus seda kasutatakse:
-*  projektides, mille nõuded on täpselt määratletud ja ei muutu
-*  valitsuse tellimuste, meditsiini, finantsvaldkonna puhul, kus dokumentatsioon ja eeskirjad on olulised
-*  väikeste projektide puhul, mille elutsükkel on lühike.
+# The aim of the 2 lesson:
+**Waterfall** is a traditional, cascading method of software development, where each successive stage starts only after the previous stage has been completed.
+Where it is used:
+* for projects where the requirements are well defined and do not change.
+* government contracts, medical, financial where documentation and regulations are essential.
+* small projects with short life cycles.
 ![](https://qaevolution.ru/wp-content/uploads/2016/01/2-optimized.png)
 
-**Waterfall** etapid:
- 1. Nõuete kogumine
- 2. Projekteerimine
- 3. Rakendamine
- 4. Testimine
- 5. Rakendamine
- 6. Hooldus
+**Waterfall** stages:
+ 1. Collection of claims
+ 2. Project design
+ 3. Implementation
+ 4. Testing
+ 5. Implementation
+ 6. Maintenance
 
-**Plussid:**
- - Lihtne ja arusaadav
- - Selge struktuur ja dokumentatsioon
- - Mugav fikseeritud eelarvete ja tähtaegade puhul
- - Hea kogenud meeskondadele
+**Pros:**
+ - Simple and straightforward
+ - Clear structure and documentation
+ - Convenient fixed budgets and deadlines
+ - Good for experienced teams
 
-**Miinused:**
- - Ei ole paindlik: raske teha muudatusi hilisemates etappides
- - Vigade parandamine varajases etapis on kallis
- - Klient näeb tulemust alles lõpus
- - Ebatõhus määratlemata nõuete puhul.
+**Cons:**
+ - Not flexible: difficult to make changes at later stages
+ - Costly to correct errors at an early stage
+ - Client only sees the result at the end
+ - Inefficient for undefined requirements
 
