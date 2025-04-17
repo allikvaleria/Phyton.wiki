@@ -76,3 +76,18 @@ Focus | The time-boxing aspect of Sprints helps the team stay focused on deliver
 4. **Consensus**: The goal is to find a reasonable estimate, often through discussion and comparison of different perspectives, ensuring everyone understands the task’s complexity.
 
 ![](https://images.prismic.io/superpupertest/Z3ppVZbqstJ99DMO_scrum-framework.png?auto=format,compress&dpr=3)
+
+# Role in Scrum
+
+### 1. **Product Owner**
+   - **Responsibility**: Manages the **Product Backlog**, prioritizing tasks and ensuring the team works on the most valuable items.
+   - **Key Tasks**: Prioritize backlog, define requirements, communicate with stakeholders.
+
+### 2. **Scrum Master**
+   - **Responsibility**: Facilitates Scrum events and removes obstacles to ensure the team follows Scrum processes.
+   - **Key Tasks**: Facilitate ceremonies, coach the team, remove impediments, support the Product Owner.
+
+### 3. **Development Team**
+   - **Responsibility**: A cross-functional group that develops the product increment each Sprint.
+   - **Key Tasks**: Work on backlog items, self-organize, collaborate, and deliver high-quality increments.
+
