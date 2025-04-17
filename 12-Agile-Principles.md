@@ -109,3 +109,19 @@ The Agile Manifesto was created in 2001 to provide developers with a more flexib
     
     **Example:** After each development project, the team evaluates its work, analyses what could be done better and adjusts the processes for the next project to avoid previous mistakes.
     
+# Flexible methodologies vs Traditional methodologies
+
+### Flexible methodologies
+
+- **Adaptability**: Flexible methodologies are adaptable and allow changes to be introduced quickly in a project.
+- **Customer engagement**: Close collaboration with customers ensures that the development process meets their needs and expectations.
+- **Iterative development**: The project is broken down into small iterations that allow frequent feedback and continuous product improvement.
+- **Team dynamics**: Emphasis on team self-regulation and collaboration rather than following a rigid hierarchy.
+
+### Traditional Methodologies
+
+- **Flexible structure**: Process follows a fixed sequence of steps from requirements to testing and release.
+- **Customer involvement**: Customer is mainly involved at the beginning of the project, changes are more difficult to introduce.
+- **Linear development**: Project planning takes place at the beginning and is followed by phased implementation.
+- **Hierarchical team organisation**: Clear division of roles and continuity, less flexibility at team level.
+
