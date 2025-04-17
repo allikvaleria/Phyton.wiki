@@ -48,7 +48,7 @@ Frequent Feedback | Sprint Reviews provide opportunities to gather feedback and 
 Continuous Improvement | Sprint Retrospectives help teams identify areas for improvement and optimize performance.
 Focus | The time-boxing aspect of Sprints helps the team stay focused on delivering high-value work.
 
-### **Sprint Results and Technical Debt Clearance**
+# **Sprint Results and Technical Debt Clearance**
 
 **Sprint Results**:
 - **Deliverables**: The outcome of each Sprint is a potentially shippable increment—features or fixes ready for release.
@@ -57,5 +57,22 @@ Focus | The time-boxing aspect of Sprints helps the team stay focused on deliver
 **Technical Debt**:
 - **Definition**: Technical debt refers to shortcuts or suboptimal code decisions made to speed up delivery but may cause issues later (e.g., harder maintenance, more bugs).
 - **Impact**: Accumulating technical debt slows down future development and increases complexity.
+
+**Planning Poker** is a popular estimation technique used in Agile methodologies, particularly in Scrum, to estimate the effort or complexity of tasks or user stories. It helps the team reach a consensus on how much effort a particular task will require, ensuring that all team members contribute their insights.
+
+## **How Planning Poker Works:**
+
+1. **Participants**: All team members, typically the Development Team, participate in the estimation session.
+  
+2. **Cards**: Each participant has a deck of cards with numbers (usually Fibonacci sequence numbers like 1, 2, 3, 5, 8, 13, 21, etc.). These numbers represent the relative effort or complexity of a task.
+
+3. **Process**:
+   - **Step 1**: The **Product Owner** or **Scrum Master** presents a user story or task to the team.
+   - **Step 2**: Team members discuss the story briefly to clarify requirements and details.
+   - **Step 3**: Each team member privately selects a card that represents their estimate of the task's complexity or effort.
+   - **Step 4**: Once all team members have selected a card, everyone reveals their chosen card at the same time.
+   - **Step 5**: If there is a wide variation in estimates, the team discusses the reasoning behind the estimates, and another round of voting may occur until a consensus is reached.
+
+4. **Consensus**: The goal is to find a reasonable estimate, often through discussion and comparison of different perspectives, ensuring everyone understands the task’s complexity.
 
 
