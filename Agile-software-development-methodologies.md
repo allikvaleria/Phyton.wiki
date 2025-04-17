@@ -4,7 +4,7 @@ The aim is to familiarise you with the different software development methods **
 The theoretical part:
 The integration of software systems and products is the exchange of data between systems with possible subsequent processing.
 
-# The aim of the 2 lesson:
+# The aim of the 2 lesson - Waterfall:
 **Waterfall** is a traditional, cascading method of software development, where each successive stage starts only after the previous stage has been completed.
 Where it is used:
 * for projects where the requirements are well defined and do not change.
