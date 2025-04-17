@@ -1,0 +1,1 @@
+![](https://www.designveloper.com/wp-content/uploads/2023/05/12-agile-principles-image.png)
