@@ -9,3 +9,30 @@
 In practice, this sees a small cross-functional team – the Scrum team – working collaboratively on bite-sized pieces of work at a time. Each piece is completed within a time-boxed period known as a ‘sprint’, with a focus on learning and improving along the way.  
 
 The term Scrum originates from a 1986 Harvard Business Review and an analogy made by the authors comparing high-performing, cross-functional teams to the scrum formation used by rugby teams. While originally designed for software development projects, Scrum is now used in many environments and is the framework of choice for nearly of agile users.
+
+Scrum is an Agile framework used for managing and completing complex projects. It is particularly popular in software development but can be applied to any field. Scrum focuses on iterative development, collaboration, and flexibility. The key components of Scrum are:
+
+### 1. **Roles:**
+   - **Product Owner:** Responsible for defining and prioritizing the features or work to be done (Product Backlog). They ensure the team delivers value to the business.
+   - **Scrum Master:** Acts as a facilitator between the Scrum team and the Product Owner. The Scrum Master ensures that the team follows Scrum practices and removes any obstacles that may impede progress.
+   - **Development Team:** A self-organizing, cross-functional group that works together to complete the tasks (Backlog Items) within a Sprint. They are responsible for delivering the product increment.
+
+### 2. **Artifacts:**
+   - **Product Backlog:** An ordered list of everything that might be needed in the product, including features, enhancements, and bug fixes. The Product Owner maintains the backlog.
+   - **Sprint Backlog:** A list of tasks to be completed during the current Sprint, derived from the Product Backlog. The Development Team owns and manages the Sprint Backlog.
+   - **Increment:** The sum of all the Product Backlog items completed during a Sprint and all previous Sprints. It must be in a usable condition and meet the Definition of Done.
+
+### 3. **Events (Ceremonies):**
+   - **Sprint:** A time-boxed iteration (usually 1 to 4 weeks) during which the Scrum team works to complete a set of items from the Product Backlog.
+   - **Sprint Planning:** A meeting at the beginning of each Sprint where the team discusses what can be done during the Sprint and how to achieve it. The team creates the Sprint Backlog in this meeting.
+   - **Daily Scrum (Stand-up):** A short, daily meeting (15 minutes) where the Development Team discusses progress, plans for the day, and any obstacles they’re facing.
+   - **Sprint Review:** At the end of the Sprint, the team demonstrates the work done and gathers feedback from stakeholders.
+   - **Sprint Retrospective:** A meeting that follows the Sprint Review, where the Scrum team reflects on the Sprint and discusses what went well, what could be improved, and how to make improvements in the next Sprint.
+
+### 4. **Sprint Goals:** 
+   Each Sprint has a clear goal that describes the desired outcome of that iteration. The goal helps the team focus and align on what needs to be achieved during the Sprint.
+
+### 5. **Definition of Done (DoD):**
+   A shared understanding of what it means for a backlog item or an increment to be considered complete. This ensures that the work is of high quality and meets all necessary criteria before it’s considered finished.
+
+Scrum’s structure is built to promote flexibility, transparency, and constant feedback. The process encourages collaboration and adaptation to changes as the team works toward the delivery of valuable increments of the product.
