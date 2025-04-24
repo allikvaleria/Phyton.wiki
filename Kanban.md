@@ -23,9 +23,18 @@ In IT, kanban boards have become part of the Lean Software Development concept. 
 * validation;
 * completed tasks.
 
-### Types of boards:
-* Physical
-* Programmatic
+# Types of boards:
+
+### Physical
+
+Divided into several sections to divide workflows:
+* into scheduled tasks awaiting assignment of executors;
+* tasks in progress;
+* completed tasks.
+
+### Programmatic
+
+This is a workspace divided into the required number of columns. Task cards are placed in these columns. The cards are moved from one column to another as the work on individual stages and the project as a whole progresses. The most popular software kanban solutions are Trello and Jira. Many additional tools are available in software kanban systems. For example, a dashboard for monitoring key team performance indicators, integration with third-party services and applications - from messengers to CRM. Task cards have options for collaborative work: assigning and notifying those responsible, checklists and comments, and the ability to attach any documents and multimedia files.
 
 # Kanban basic principles:
 Visualization of tasks - a board (real or virtual) with cards is used, where you can see what stage each task is at.
@@ -35,3 +44,9 @@ WIP (Work In Progress) limitation - limit the number of tasks in a work to avoid
 Flow control - keep an eye on the speed at which tasks are progressing.
 
 Clear rules and continuous improvement - the team regularly analyzes the process and makes improvements.
+
+### Where you can use Kanban:
+* **In development team:** track tasks on features, bugs, etc.
+* **In marketing:** campaigns, posts, reports.
+* **In personal life:** tasks for home, studies, travel planning.
+* **In support:** tracking customer requests.
