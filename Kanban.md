@@ -26,3 +26,12 @@ In IT, kanban boards have become part of the Lean Software Development concept. 
 ### Types of boards:
 * Physical
 * Programmatic
+
+# Kanban basic principles:
+Visualization of tasks - a board (real or virtual) with cards is used, where you can see what stage each task is at.
+
+WIP (Work In Progress) limitation - limit the number of tasks in a work to avoid spreading yourself thin.
+
+Flow control - keep an eye on the speed at which tasks are progressing.
+
+Clear rules and continuous improvement - the team regularly analyzes the process and makes improvements.
