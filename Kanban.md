@@ -22,3 +22,7 @@ In IT, kanban boards have become part of the Lean Software Development concept. 
 * testing;
 * validation;
 * completed tasks.
+
+### Types of boards:
+* Physical
+* Programmatic
