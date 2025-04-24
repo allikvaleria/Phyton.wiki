@@ -52,6 +52,7 @@ This is a workspace divided into the required number of columns. Task cards are 
 * **In support:** tracking customer requests.
 
 # How Kanban differs from Scrum
+![](https://cdn-dilge.nitrocdn.com/CEoyLRJrMZkvcZHgfQFGOitFXuUyzTkm/assets/images/optimized/rev-5858ab4/projectmanagement.ie/wp-content/uploads/2022/05/kanban-board-vs-scrum-board.png)
 
 Kanban is sometimes mistakenly conflated with another project management methodology, Scrum. Both Kanban and Scrum use whiteboards as a visualization tool, but the methodologies and principles of the approaches are different.
 
