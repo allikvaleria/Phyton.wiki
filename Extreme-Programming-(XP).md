@@ -93,4 +93,3 @@ In Extreme Programming (XP), planning and feedback play a key role in enabling a
 * **Pair programming and code review:** Two developers work together, sharing experiences and identifying bugs immediately. This improves code quality and avoids "blurry vision", when one person may miss obvious errors.
 
 * **Retrospectives:** At the end of each iteration, the team analyzes what went well, what can be improved, and what changes to make in the next sprint to continually improve process efficiency.
-![](https://www.pmi.org/-/media/pmi/microsites/disciplined-agile/scrum-kanban-xp.png?rev=b1427aa5c8154c9bb15e2203889e45f2&sc_lang=en)
