@@ -42,3 +42,29 @@ XP helps you adapt to change, respond quickly to customer needs and deliver a qu
 * **Coding** - coding should be done with the client and involves pair programming to improve the quality of the code.
 
 * **Testing** - all code should be unit tested before being included in the project, additional tests should be created if errors are found.
+
+## 12 Practices of Extreme Programming (XP):
+
+1. **Collaborative planning** - All project participants - clients, architects, developers - plan the work together to have a common understanding of the goals.
+
+2. **Client participation in test development** - Clients help create test criteria so that the result meets their expectations.
+
+3. **Regular releases** - The team frequently showcases the results of the work to get feedback quickly.
+
+4. **Simple and effective design** - As clear and functional solutions as possible are chosen to simplify implementation and maintenance.
+
+5. **Pair programming** - Programmers work in pairs, share experience and control code quality at once.
+
+6. **Test-driven development (TDD)** - First tests are written, then the code that should pass them.
+
+7. **Constant refactoring** - The code is regularly improved: its readability is increased and complexity is reduced.
+
+8. **Collective code ownership** - Any programmer can change any part of the project to improve the result.
+
+9. **Continuous integration** - Changes are often merged into common code, which helps to find and fix bugs quickly.
+
+10. **Realistic workload estimation** - The team takes on as many tasks as it can realistically accomplish without overloading.
+
+11. **Common communication language** - All participants use the same terms to describe the project to avoid misunderstandings.
+
+12. **Adherence to code standards** - All code is written to generally accepted quality and security standards.
