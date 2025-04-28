@@ -17,3 +17,15 @@ XP aitab teil kohaneda muutustega, reageerida kiiresti kliendi vajadustele ja pa
 * Aja hindamine ja planeerimine: „release planning“ ja „iteration planning“ aitavad hinnata ülesannete täitmiseks kuluvat aega täpsemalt ja jaotada ressursse tõhusamalt.
 
 * Tagasiside ja testimine: Pidev testimine ja integreerimine võimaldab kiiresti tuvastada ja parandada vigu, parandada toote kvaliteeti ja anda kiiret tagasisidet.
+
+## Extreme Programming'i viis väärtust:
+
+* **Lihtsus** - XP keskendub arendamisele, mis on tegelikult vajalik, vältides tarbetut keerukust.
+
+* **Suhtlemine** - avatud ja ausat suhtlemist meeskonnas peetakse projekti edukuse seisukohalt kriitiliseks.
+
+* **Tagasiside** - XP hõlmab sagedast ja kiiret tagasisidet klientidelt, mis võimaldab projekti kiiresti kohandada turu nõudmistele.
+
+* **Julgus** - meeskond vajab julgust, et teha otsuseid, projekteerida muudatusi ja säilitada kõrgeid kvaliteedistandardeid.
+
+* **Austus** - iga meeskonnaliige on väärtustatud oma panuse eest ning kõik peavad austama kolleegide arvamusi ja tööd.
