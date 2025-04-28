@@ -4,3 +4,16 @@
 
 **Extreme Programming (XP)** on üks agiilsetest metoodikatest. Vaatamata nimele on mõned tavad juba muutunud tööstusstandardiks - näiteks refaktooring ja pidev integreerimine. XP keskendub arendusprotsessi lihtsustamisele, dokumentatsiooni minimeerimisele ja kliendi tagasiside maksimeerimisele.
 
+### Milliseid probleeme Extreme Programming lahendab
+
+XP aitab teil kohaneda muutustega, reageerida kiiresti kliendi vajadustele ja pakkuda kvaliteetset toodet. Siin on peamised probleemid, mille puhul XP aitab:
+
+* Muutuvad nõuded: XP kasutab lühikesi iteratsioone ja sagedasi väljalaskeid, mis võimaldab meeskonnal kiiresti kohaneda uute kliendinõudmistega.
+
+* Koodikvaliteet: Paarisprogrammeerimine ja pidev ümbertöötamine aitavad säilitada koodi kõrget kvaliteeti ja vigade varajast avastamist.
+
+* Meeskonna suhtlemine: Igapäevased koosolekud parandavad suhtlust kõigi projektis osalejate vahel, hõlbustades kiiret probleemide lahendamist.
+
+* Aja hindamine ja planeerimine: „release planning“ ja „iteration planning“ aitavad hinnata ülesannete täitmiseks kuluvat aega täpsemalt ja jaotada ressursse tõhusamalt.
+
+* Tagasiside ja testimine: Pidev testimine ja integreerimine võimaldab kiiresti tuvastada ja parandada vigu, parandada toote kvaliteeti ja anda kiiret tagasisidet.
