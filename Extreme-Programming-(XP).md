@@ -29,6 +29,7 @@ XP aitab teil kohaneda muutustega, reageerida kiiresti kliendi vajadustele ja pa
 * **Julgus** - meeskond vajab julgust, et teha otsuseid, projekteerida muudatusi ja säilitada kõrgeid kvaliteedistandardeid.
 
 * **Austus** - iga meeskonnaliige on väärtustatud oma panuse eest ning kõik peavad austama kolleegide arvamusi ja tööd.
+![](https://www.toolsqa.com/gallery/Agile%20-%20Scrum/2.Extreme%20Programming%20Values.jpg)
 
 ## Extreme Programming'i viis reeglit:
 
