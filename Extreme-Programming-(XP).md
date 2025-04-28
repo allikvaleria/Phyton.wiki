@@ -93,3 +93,12 @@ In Extreme Programming (XP), planning and feedback play a key role in enabling a
 * **Pair programming and code review:** Two developers work together, sharing experiences and identifying bugs immediately. This improves code quality and avoids "blurry vision", when one person may miss obvious errors.
 
 * **Retrospectives:** At the end of each iteration, the team analyzes what went well, what can be improved, and what changes to make in the next sprint to continually improve process efficiency.
+
+## Comparison: XP vs Scrum vs KanbanCriteria
+ | Extreme Programming (XP) | Scrum | Kanban
+-- | -- | -- | --Main Focus | Code quality and adaptability to change | Project management through sprints | Continuous improvement of task flow
+Iterations | Short (1–2 weeks) | Fixed-length sprints (2–4 weeks) | No fixed iterations (continuous flow)Planning | Release Planning, Iteration Planning | Sprint Planning | Planning "on demand"
+Roles | Customer, Programmers, Coach, Tracker, Tester | Product Owner, Scrum Master, Team | No strict roles (some guidelines exist)Engineering Practices | Strong focus (TDD, pair programming, refactoring) | Lightly mentioned (assumed by default) | Not specified
+Feedback | Continuous: from customer, through tests, and pair programming | At the end of each sprint (review & retro) | Continuous via board visualizationPerformance Tracking | Maintained through sustainable pace and testing | Measured by sprint velocity | Measured by task lead time
+Changing Priorities | Possible at any time | Only between sprints | Possible at any timeTeam Size | Small teams (5–12 people) | Small teams (5–9 people) | Suitable for teams of any size
+Best for | Startups and fast-changing environments | Projects with clear phases and deliverables | Support, maintenance, operational workflows
