@@ -71,3 +71,15 @@ XP helps you adapt to change, respond quickly to customer needs and deliver a qu
 
 12. **Adherence to code standards** - All code is written to generally accepted quality and security standards.
 ![](https://www.c-sharpcorner.com/article/temp/75620/Images/XP.png)
+
+## Planning and Feedback Threads in Extreme Programming
+
+In Extreme Programming (XP), planning and feedback play a key role in enabling adaptation to change and continuous product improvement. These processes keep development speed and quality high by preventing functionality obsolescence. The following describes how XP organizes planning and feedback integration.
+
+### Planning cycles
+
+* **Release Planning:** The team defines the long-term goals, key product features and release schedule together with the customers. This sets the stage for more detailed work in the next phases.
+
+* **Iteration Planning:** Before each iteration, the team selects tasks for the sprint, breaking them down into small manageable chunks. This allows for flexibility and faster product improvement.
+
+* **Daily Planning:** Each day starts with a short meeting (stand-up) to discuss progress, challenges, and plans for the day. This supports team synchronization and helps focus on iteration goals.
