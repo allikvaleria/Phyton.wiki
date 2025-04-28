@@ -42,6 +42,7 @@ XP helps you adapt to change, respond quickly to customer needs and deliver a qu
 * **Coding** - coding should be done with the client and involves pair programming to improve the quality of the code.
 
 * **Testing** - all code should be unit tested before being included in the project, additional tests should be created if errors are found.
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgB8yvxW79ipjILdHRVgKW4x6PcOghZhyphenhyphennb0OvvCr14uT4t2QWz8Bnov0ulsdWNwUPcjOunLdkttSGwZEaPsFPdIdmObson1NkNA_DxIAWpgeYF1_HRHz0u0cbowZ64ykAtc0ev7yc3vmjO/s1600/12.PNG)
 
 ## 12 Practices of Extreme Programming (XP):
 
@@ -68,3 +69,4 @@ XP helps you adapt to change, respond quickly to customer needs and deliver a qu
 11. **Common communication language** - All participants use the same terms to describe the project to avoid misunderstandings.
 
 12. **Adherence to code standards** - All code is written to generally accepted quality and security standards.
+![](https://www.c-sharpcorner.com/article/temp/75620/Images/XP.png)
