@@ -83,3 +83,13 @@ In Extreme Programming (XP), planning and feedback play a key role in enabling a
 * **Iteration Planning:** Before each iteration, the team selects tasks for the sprint, breaking them down into small manageable chunks. This allows for flexibility and faster product improvement.
 
 * **Daily Planning:** Each day starts with a short meeting (stand-up) to discuss progress, challenges, and plans for the day. This supports team synchronization and helps focus on iteration goals.
+
+### Feedback
+
+* **Customer feedback:** Customers are actively involved in the process, regularly checking the results and making adjustments. This helps to steer development in the right direction in a timely manner and increase product satisfaction.
+
+* **Testing:** Tests are written before the code, defining the expected behavior of the system. Continuous testing helps to quickly find and fix bugs at all stages of development.
+
+* **Pair programming and code review:** Two developers work together, sharing experiences and identifying bugs immediately. This improves code quality and avoids "blurry vision", when one person may miss obvious errors.
+
+* **Retrospectives:** At the end of each iteration, the team analyzes what went well, what can be improved, and what changes to make in the next sprint to continually improve process efficiency.
