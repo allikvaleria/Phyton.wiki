@@ -2,43 +2,43 @@
 
 ![](https://images.squarespace-cdn.com/content/v1/651d32259770785823833392/7f127fdf-483a-45fb-bc19-a8011a481257/XP+practices+1335x737.jpg)
 
-**Extreme Programming (XP)** on üks agiilsetest metoodikatest. Vaatamata nimele on mõned tavad juba muutunud tööstusstandardiks - näiteks refaktooring ja pidev integreerimine. XP keskendub arendusprotsessi lihtsustamisele, dokumentatsiooni minimeerimisele ja kliendi tagasiside maksimeerimisele.
+**Extreme Programming (XP)** is one of the agile methodologies. Despite the name, some practices have already become industry standards - such as refactoring and continuous integration. XP focuses on simplifying the development process, minimising documentation and maximising customer feedback.
 
-## Milliseid probleeme Extreme Programming lahendab
+## What Extreme Programming solves
 
-XP aitab teil kohaneda muutustega, reageerida kiiresti kliendi vajadustele ja pakkuda kvaliteetset toodet. Siin on peamised probleemid, mille puhul XP aitab:
+XP helps you adapt to change, respond quickly to customer needs and deliver a quality product. Here are the main problems XP can help with:
 
-* Muutuvad nõuded: XP kasutab lühikesi iteratsioone ja sagedasi väljalaskeid, mis võimaldab meeskonnal kiiresti kohaneda uute kliendinõudmistega.
+* Changing requirements.
 
-* Koodikvaliteet: Paarisprogrammeerimine ja pidev ümbertöötamine aitavad säilitada koodi kõrget kvaliteeti ja vigade varajast avastamist.
+* Code quality.
 
-* Meeskonna suhtlemine: Igapäevased koosolekud parandavad suhtlust kõigi projektis osalejate vahel, hõlbustades kiiret probleemide lahendamist.
+* Team communication.
 
-* Aja hindamine ja planeerimine: „release planning“ ja „iteration planning“ aitavad hinnata ülesannete täitmiseks kuluvat aega täpsemalt ja jaotada ressursse tõhusamalt.
+* Time estimation and planning: release planning and iteration planning help to estimate the time needed to complete tasks more accurately and allocate resources more efficiently.
 
-* Tagasiside ja testimine: Pidev testimine ja integreerimine võimaldab kiiresti tuvastada ja parandada vigu, parandada toote kvaliteeti ja anda kiiret tagasisidet.
+* Continuous testing and integration allows for quick identification and correction of bugs, improvement of product quality and rapid feedback.
 
-## Extreme Programming'i viis väärtust:
+## Five values of Extreme Programming:
 
-* **Lihtsus** - XP keskendub arendamisele, mis on tegelikult vajalik, vältides tarbetut keerukust.
+* **Simplicity** - XP concentrates on development that is really necessary, avoiding unnecessary complexity.
 
-* **Suhtlemine** - avatud ja ausat suhtlemist meeskonnas peetakse projekti edukuse seisukohalt kriitiliseks.
+* **Communication** - open and honest communication within the team is considered critical to the success of the project.
 
-* **Tagasiside** - XP hõlmab sagedast ja kiiret tagasisidet klientidelt, mis võimaldab projekti kiiresti kohandada turu nõudmistele.
+* **Feedback** - XP includes frequent and rapid feedback from customers, allowing the project to be quickly adapted to market demands.
 
-* **Julgus** - meeskond vajab julgust, et teha otsuseid, projekteerida muudatusi ja säilitada kõrgeid kvaliteedistandardeid.
+* **Courage** - The team needs courage to make decisions, design changes and maintain high quality standards.
 
-* **Austus** - iga meeskonnaliige on väärtustatud oma panuse eest ning kõik peavad austama kolleegide arvamusi ja tööd.
+* **Respect** - each team member is valued for his or her contribution, and everyone must respect the opinions and work of colleagues.
 ![](https://www.toolsqa.com/gallery/Agile%20-%20Scrum/2.Extreme%20Programming%20Values.jpg)
 
-## Extreme Programming'i viis reeglit:
+## Five rules of Extreme Programming:
 
-* **Planeerimine** - XP nõuab projekti pidevat kontrollimist selle elujõulisuse osas ja tööplaani kohandamist.
+* **Planning** - XP requires constant checking of the viability of the project and adjustment of the work plan.
 
-* **Juhtimine** - XP puhul on oluline säilitada tasakaal tööprotsessis, tagades piisava teabe ja ülesannete jagamise.
+* **Management** - In XP, it is important to maintain a balance in the workflow by ensuring adequate information and task sharing.
 
-* **Projekteerimine** - alustades võimalikult lihtsast projektist, mida saab seejärel keerulisemaks muuta.
+* **Projecting** - starting with as simple a project as possible, which can then be made more complex.
 
-* **Kodeerimine** - kodeerimine peaks toimuma koos kliendiga ja hõlmab paariprogrammeerimist, et parandada koodi kvaliteeti.
+* **Coding** - coding should be done with the client and involves pair programming to improve the quality of the code.
 
-* **Testimine** - kogu kood peaks enne projekti lisamist läbima ühiktestimise, vigade leidmisel tuleks luua täiendavaid teste.
+* **Testing** - all code should be unit tested before being included in the project, additional tests should be created if errors are found.
