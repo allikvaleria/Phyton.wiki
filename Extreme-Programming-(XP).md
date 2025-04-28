@@ -95,7 +95,7 @@ In Extreme Programming (XP), planning and feedback play a key role in enabling a
 * **Retrospectives:** At the end of each iteration, the team analyzes what went well, what can be improved, and what changes to make in the next sprint to continually improve process efficiency.
 
 ## Comparison: XP vs Scrum vs KanbanCriteria
- | Extreme Programming (XP) | Scrum | Kanban
+| Extreme Programming (XP) | Scrum | Kanban
 -- | -- | -- | --Main Focus | Code quality and adaptability to change | Project management through sprints | Continuous improvement of task flow
 Iterations | Short (1–2 weeks) | Fixed-length sprints (2–4 weeks) | No fixed iterations (continuous flow)Planning | Release Planning, Iteration Planning | Sprint Planning | Planning "on demand"
 Roles | Customer, Programmers, Coach, Tracker, Tester | Product Owner, Scrum Master, Team | No strict roles (some guidelines exist)Engineering Practices | Strong focus (TDD, pair programming, refactoring) | Lightly mentioned (assumed by default) | Not specified
