@@ -62,3 +62,7 @@ Some of the most common lean tools and techniques used by organizations and team
 * **Continuous Flow:** allows you to move a single product through every step of your process instead of grouping work items into batches.
 * **Heijunka:** reduce unevenness and minimize the risk of overburdening in processes.
 * **Hoshin Kanri:** a 7-step planning process used to communicate strategic goals across the company.
+
+# Linemanagement: Looking to the Future
+
+As technology continues to evolve, lin-management continues to adapt. The integration of digital tools and data analytics is significantly changing lin practices. For example, lin-manufacturing now makes heavy use of Industry 4.0 technologies such as IoT sensors and artificial intelligence to make real-time decisions and further optimize processes. In addition, lin-management is increasingly being applied to achieve sustainability, including reducing environmental losses and carbon emissions.
