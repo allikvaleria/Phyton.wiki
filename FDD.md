@@ -24,6 +24,16 @@ FDD is characterized by its strong emphasis on developing features, where each f
 
 * **Build by Feature:** Finally, the actual development work begins. Each feature is developed independently, and once completed, it is integrated into the overall system. The development process follows a rigorous process to ensure that each feature meets the specified requirements and functions as intended.
 
+* **Generic Modeling Creation:** In this initial phase, the team creates a high-level model of the system that serves as the foundation for future feature development. It includes domain and system architecture studies.
+
+* **Creating a list of functionalities:** Once the overall model is complete, the team breaks the system down into a list of functionalities, each representing a small feature that can be implemented in two weeks or less. This list serves as the system development plan.
+
+* **Planning by feature:** Once the list of features is ready, the team organizes the work for each feature. Each capability is assigned to a different developer, and a schedule is established to match the team's capabilities.
+
+* **Design by Functional Capability:** In this phase, the team designs each functional capability in detail. The design is done in phases and each capability is designed separately before development begins.
+
+* **Feature-by-feature development:** This is the actual development phase where each feature is designed and integrated into the system. The development follows a rigorous process to ensure that each feature meets the requirements and works properly.
+
 # Characteristics of FDD
 
 * **Short iterative:** FDD lifecycle works in simple and short iterations to efficiently finish the work on time and gives good pace for large projects.
@@ -40,3 +50,14 @@ FDD is characterized by its strong emphasis on developing features, where each f
 **Customer Satisfaction:** The methodology focuses on delivering features that are valuable to the customer, ensuring their satisfaction. | **Feature-Centric:** Focusing primarily on features may sometimes overlook broader system concerns, such as technical debt or scalability.
 **Quality:** FDD places a strong emphasis on maintaining high-quality standards throughout the development process, helping deliver reliable, bug-free software. | **Rigid Structure:** The process can sometimes feel rigid, especially if the project requires flexibility or changes to the feature list mid-development.
 
+# Application of FDD in various industries
+
+* **Software Development:** FDD is used to manage the development of software products where it is important to clearly define functionality and iterate quickly to achieve results.
+
+* **Financial Technology:** For large-scale fintech projects where a high degree of accuracy and compliance with customer requirements is important, FDD helps to systematize and accelerate development processes, allowing faster adaptation of the product to market needs.
+
+* **Mobile applications:** For mobile applications where new features need to be added quickly with regular updates, FDD provides a convenient model for working on small but valuable features that can be released regularly.
+
+* **Government and large corporations:** In large and often bureaucratic organizations, FDD helps structure processes, simplifying project control and improving communication between different teams and levels.
+
+![](https://vitlyoshin.com/wp-content/uploads/2023/04/feature-driven-development-methodology.jpg)
