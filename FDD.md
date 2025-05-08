@@ -60,6 +60,14 @@ FDD is characterized by its strong emphasis on developing features, where each f
 
 * **Government and large corporations:** In large and often bureaucratic organizations, FDD helps structure processes, simplifying project control and improving communication between different teams and levels.
 
+## Comparison of FDD with other development methodologies
+
+| Methodology | Description | Comparison with FDD |
+|-------------|-------------|----------------------|
+| Agile | A flexible, iterative approach focused on customer collaboration and rapid delivery. | Both Agile and FDD promote adaptability and frequent delivery. However, FDD is more structured, emphasizing modeling and planning around individual features. |
+| Scrum | An Agile framework using short, time-boxed iterations (sprints) and daily team collaboration. | While Scrum focuses on delivering work in sprints, FDD centers on building specific, well-defined features. FDD offers more formal processes, which can benefit larger teams. |
+| Waterfall | A linear, sequential development process with distinct phases (e.g., requirements, design, implementation). | Unlike Waterfall, FDD is iterative and allows for quicker adaptation to change through regular feature releases. |
+
 # FDD Full Form: Conclusion
 
 In conclusion. Feature Driven Development (FDD) is a powerful and flexible software development methodology that emphasises iterative and incremental development, regular progress reporting, and code ownership. FDD is designed to deliver business value by focusing on delivering features or functionalities in a structured and organized manner. By following the five core principles of FDD. software development teams can deliver high-quality software products that meet the needs of their customers and provide value to their businesses. While FDD may not be suitable for every software development project, its flexibility and adaptability make it an attractive option for many organizations.
