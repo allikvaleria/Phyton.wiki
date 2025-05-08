@@ -104,3 +104,26 @@ _**User Story Mapping**_ is more than just a planning technique — it’s a pow
 As with any Agile tool, its success depends on how it's used: involve real users, keep your goals clear, and treat the story map as a living artifact. When done right, Story Mapping becomes a bridge between ideas and impact — turning sticky notes into user success.
 
 ![](https://images.ctfassets.net/4zfc07om50my/2L6PZsVa9BxA7Wx05nMwZU/7a58194fab6c423da972936de7ab0034/jobs-to-be-done-large?w=1920&h=1066&q=90&fm=webp&bg=transparent)
+
+# Understanding Personas in Story Mapping
+
+To make Story Mapping truly effective, it’s essential to anchor the process in a deep understanding of your users — and that’s where ***Personas*** come in.
+
+**Persona** is a fictional yet research-based representation of a key user segment. Each persona reflects real goals, behaviors, motivations, and pain points. Incorporating personas into your story mapping sessions helps your team stay focused on who you're building for and why.
+
+### Why use Personas in Story Mapping?
+
+* **Keep the user at the center** – Personas remind teams that every feature should serve real people with specific needs.
+* **Clarify priorities** – When deciding what stories to prioritize, you can ask: “Which persona does this help, and how?”
+* **Support empathy** – Seeing the product through the eyes of a persona enhances customer-centric thinking.
+* **Guide edge cases and scenarios** – Different personas may take different paths to the same goal, highlighting necessary variations in the user journey.
+
+# How to apply Personas in your Story Map:
+
+1. **Introduce Personas early** – At the start of your story mapping session, present 2–3 key personas and ensure everyone understands them.
+2. **Map with personas in mind** – As you define activities and tasks, ask how each persona would approach them. Add sticky notes or tags to stories to indicate which persona(s) they support.
+3. **Prioritize for real users** – Use personas to help shape your MVP by choosing the minimum features that serve your most critical persona(s).
+4. **Adapt over time** – As new research comes in or product strategy evolves, update your personas — and reflect those changes in your map.
+
+By combining **Personas** with **Story Mapping**, you make sure that your product vision is not only strategic but also deeply human.
+
