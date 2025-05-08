@@ -62,7 +62,7 @@ FDD is characterized by its strong emphasis on developing features, where each f
 
 ## Comparison of FDD with other development methodologies
 
-| Methodology | Description | Comparison with FDD |
+| **Methodology** | **Description** | **Comparison with FDD** |
 |-------------|-------------|----------------------|
 | Agile | A flexible, iterative approach focused on customer collaboration and rapid delivery. | Both Agile and FDD promote adaptability and frequent delivery. However, FDD is more structured, emphasizing modeling and planning around individual features. |
 | Scrum | An Agile framework using short, time-boxed iterations (sprints) and daily team collaboration. | While Scrum focuses on delivering work in sprints, FDD centers on building specific, well-defined features. FDD offers more formal processes, which can benefit larger teams. |
