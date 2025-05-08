@@ -23,3 +23,20 @@ FDD is characterized by its strong emphasis on developing features, where each f
 * **Design by Feature:** In this phase, the design team focuses on designing each feature in detail. The design work is done incrementally, with the design for each feature being finalized before development begins. This phase ensures that the features are well thought out and ready for development.
 
 * **Build by Feature:** Finally, the actual development work begins. Each feature is developed independently, and once completed, it is integrated into the overall system. The development process follows a rigorous process to ensure that each feature meets the specified requirements and functions as intended.
+
+# Characteristics of FDD
+
+* **Short iterative:** FDD lifecycle works in simple and short iterations to efficiently finish the work on time and gives good pace for large projects.
+* **Customer focused:** This agile practice is totally based on inspection of each feature by client and then pushed to main build code.
+* **Structured and feature focused:** Initial activities in lifecycle builds the domain model and features list in the beginning of timeline and more than 70% of efforts are given to last 2 activities.
+* **Frequent releases:** Feature-driven development provides continuous releases of features in the software and retaining continuous success of the project.
+
+# The benefits and drawbacks of Feature-Driven Development (FDD):
+
+**Benefits** | **Drawbacks**
+-- | --
+Increased Efficiency: FDD breaks down development into smaller, manageable tasks, allowing teams to deliver software features more efficiently. | Requires Significant Planning: FDD needs careful upfront planning to create the feature list and model, which can take time.
+Improved Team Coordination: FDD ensures that all team members are aligned and on the same page, enhancing collaboration. | May Not Be Suitable for Small Projects: FDD is designed for large-scale projects, so it might be overkill for small teams or simple projects.
+Customer Satisfaction: The methodology focuses on delivering features that are valuable to the customer, ensuring their satisfaction. | Feature-Centric: Focusing primarily on features may sometimes overlook broader system concerns, such as technical debt or scalability.
+Quality: FDD places a strong emphasis on maintaining high-quality standards throughout the development process, helping deliver reliable, bug-free software. | Rigid Structure: The process can sometimes feel rigid, especially if the project requires flexibility or changes to the feature list mid-development.
+
