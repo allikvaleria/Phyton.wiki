@@ -47,8 +47,32 @@ Clients tell me that not only does story mapping help them make sense of their s
 5️⃣ | Sculpt a Valuable First Boulder | Choose the minimum set of tasks from each activity to form an MVP — something that works end-to-end. | _Basic flow: Search → View → Join event_
 6️⃣ | Continue Sculpting | Plan next releases. Prioritize remaining stories across or within activities. Organize map horizontally to represent future releases. | _Next: Add chat, user profiles, filters, etc._
 
+# What happens after user story mapping is completed?
+
+With your story map built, it is time to schedule your prioritized stories into sprints and releases. You may want to share or review the user story map with teams that did not participate, including leadership, to ensure everyone agrees on the product roadmap. Anyone contributing work to the upcoming sprint or release who was not represented in the mapping exercise will need to add their work in as well.
+
+### Here are a few more tips for putting your user story map into play:
+
+* Transfer user story mapping artifacts into a shared tool. Engineering may need to add technical specifications and acceptance criteria to ensure all the work delivers the user value identified in the story mapping exercise.
+
+* Keep iterating. Your user story map should not be static. Update it with findings from research spikes, revised estimations, and user feedback. The story map can also be used as a visual roadmap to communicate both the planned work and work that remains.
+
+* Take advantage of each exercise as an opportunity to get closer to customers and increase your levels of empathy for what the customer is trying to accomplish. Story mapping is a tool to help create customer value with an incremental, iterative approach, and it presents opportunities to learn and improve as you go.
+
 # Using Story Mapping With Existing Applications
 
 Story Mapping is not just for new applications. You can use it for existing applications as well. To help you understand what an application does and recreate its big picture so you can take advantage of having that when moving forward. And of course to map out new features and put them in context with the existing application.
 
 If you can’t (aren’t allowed) to build a full Story Map of the existing application first, at least get all the existing user activities in place. This’ll give you the context for new features. And it’ll also give you a place to put the tasks you need to add or change in existing user activities. For example, when you create a new feature to send out targeted emails. You’ll need to add selecting multiple contacts in the existing contacts list. And you’ll probably need to add some extra filtering capabilities there as well.
+
+# What are some challenges of user story mapping?
+
+User story mapping can be beneficial for product managers who want to move fast and build offerings customers love, but it can also yield disappointing results if you face any of the following challenges:
+
+* **No clear customer:** If you do not know who the customer is, then it is impossible to work out how they experience the product. You must know for whom you are mapping stories.
+
+* **No clear problem:** If you do not know what problem your product is solving for customers, the entire exercise of user story mapping can backfire. Building out stories towards the wrong customer goal can result in a waste of time and resources — not just in the exercise itself, but also for the sprints and releases that are based on it.
+
+* **Limited utility:** Physical story maps made from sticky notes on a whiteboard are difficult to keep updated. The notes stop being sticky and fall off, whiteboards get cleaned and the work is lost, or iterations and releases get shipped without updates to the board. Additionally, story maps built in a single, physical location do not serve teams in other locations who cannot see them. This is why virtual whiteboarding is the choice for many teams.
+
+* **Re-work and redundancy:** Stories from a user story map typically need to be recreated in a flat backlog afterwards, such as a software development tool, in order for engineering teams to begin working on them. As a result, this exercise can make these folks feel that they are doing the same work twice. However, if you use Aha! software, the user stories on your user story map are connected to the real work that they represent.
