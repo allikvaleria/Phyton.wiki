@@ -35,4 +35,30 @@ Faster time to market: A pull system ensures work is only done when there's actu
 Improved quality: Lean focuses on eliminating defects, leading to better product and service quality. | May not be suitable for all industries: Some industries may have complex, non-standard processes where Lean principles may not fully apply.
 Continuous improvement: Encourages a culture of ongoing refinement, helping organizations adapt to market changes and stay competitive. | Potential for over-optimization: Focusing too much on efficiency can result in overly optimized processes that lack flexibility, reducing the ability to innovate.
 
+# Lean Management Examples 
 
+**Lean Software Development**
+In 2003, Mary and Tom Poppendieck published *Lean Software Development: An Agile Toolkit*, outlining how Lean principles can be applied to software development. Initially slow to gain popularity, it became one of the leading methods for software development.
+
+**The Lean Startup**
+Eric Ries developed a Lean-based methodology to help startups succeed, which he described in his 2011 book *The Lean Startup*. It focuses on 5 principles aimed at making startups more flexible and responsive to change, helping them shorten product development cycles and test business concepts quickly.
+
+**Lean Accounting**
+Lean accounting applies Lean principles, like waste reduction and delivering value to customers, to financial practices. It helps streamline financial processes, making them clearer and more relevant across teams, and aligns financial goals with overall business strategy.
+
+**Lean Management in Healthcare**
+Lean management principles are increasingly applied in healthcare to improve patient care, service quality, worker satisfaction, and cost-effectiveness.
+
+# What Are the Different Tools of Lean Management?
+
+Some of the most common lean tools and techniques used by organizations and teams new to the Lean philosophy include:
+
+* **Value-Stream Mapping (VSM):** for visualization, analysis, and improvement of all the steps in a product or service delivery process.
+* **5 Whys Root Cause Analysis:** for uncovering the root cause of process bottlenecks and constraints.
+* **Kanban:** for defining, managing, and improving services that deliver knowledge work.
+* **5S Method:** for workspace optimization to reduce waste and streamline processes.
+* **Gemba Walk:** the main idea of the Gemba walk is for managers and leaders on every level to take regular walks around the shop floor and be involved in finding wasteful activities.
+* **Andon:** a system developed to alert operators about an issue on the production line in lean manufacturing.
+* **Continuous Flow:** allows you to move a single product through every step of your process instead of grouping work items into batches.
+* **Heijunka:** reduce unevenness and minimize the risk of overburdening in processes.
+* **Hoshin Kanri:** a 7-step planning process used to communicate strategic goals across the company.
