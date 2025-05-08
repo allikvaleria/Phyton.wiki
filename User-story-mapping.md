@@ -32,10 +32,10 @@ The result is a Story Map: all the user stories arranged in functional groups. T
 
 **Step** | **Title** | **Description** | **Example (Fun Events Club)**
 -- | -- | -- | --
-1️⃣ | Start With the Big Boulders | Identify major user activities (big stories) your app supports. Arrange them in a user-logical sequence. | Look for events, Join/host events, Moderate events
-2️⃣ | Crack Your Boulders Open | Break activities into user tasks and subtasks. This forms the backbone of your Story Map. | “Join event” → Select event → View details → Join
-3️⃣ | Find the Pebbles That Got Away | Walk through the map with a stakeholder to identify missing steps, pain points, edge cases. Add sticky notes with insights. | Missed steps: “Edit event”, “Cancel RSVP”
-4️⃣ | Put Your Pebbles in Line | Prioritize tasks/subtasks within each activity (not across them). Focus on importance, not full detail. | Order subtasks under “Host event” by necessity
-5️⃣ | Sculpt a Valuable First Boulder | Choose the minimum set of tasks from each activity to form an MVP — something that works end-to-end. | Basic flow: Search → View → Join event
-6️⃣ | Continue Sculpting | Plan next releases. Prioritize remaining stories across or within activities. Organize map horizontally to represent future releases. | Next: Add chat, user profiles, filters, etc.
+1️⃣ | Start With the Big Boulders | Identify major user activities (big stories) your app supports. Arrange them in a user-logical sequence. | _Look for events, Join/host events, Moderate events_
+2️⃣ | Crack Your Boulders Open | Break activities into user tasks and subtasks. This forms the backbone of your Story Map. | _“Join event” → Select event → View details → Join_
+3️⃣ | Find the Pebbles That Got Away | Walk through the map with a stakeholder to identify missing steps, pain points, edge cases. Add sticky notes with insights. | _Missed steps: “Edit event”, “Cancel RSVP”_
+4️⃣ | Put Your Pebbles in Line | Prioritize tasks/subtasks within each activity (not across them). Focus on importance, not full detail. | _Order subtasks under “Host event” by necessity_
+5️⃣ | Sculpt a Valuable First Boulder | Choose the minimum set of tasks from each activity to form an MVP — something that works end-to-end. | _Basic flow: Search → View → Join event_
+6️⃣ | Continue Sculpting | Plan next releases. Prioritize remaining stories across or within activities. Organize map horizontally to represent future releases. | _Next: Add chat, user profiles, filters, etc._
 
