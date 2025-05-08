@@ -35,8 +35,8 @@ FDD is characterized by its strong emphasis on developing features, where each f
 
 **Benefits** | **Drawbacks**
 -- | --
-Increased Efficiency: FDD breaks down development into smaller, manageable tasks, allowing teams to deliver software features more efficiently. | Requires Significant Planning: FDD needs careful upfront planning to create the feature list and model, which can take time.
-Improved Team Coordination: FDD ensures that all team members are aligned and on the same page, enhancing collaboration. | May Not Be Suitable for Small Projects: FDD is designed for large-scale projects, so it might be overkill for small teams or simple projects.
-Customer Satisfaction: The methodology focuses on delivering features that are valuable to the customer, ensuring their satisfaction. | Feature-Centric: Focusing primarily on features may sometimes overlook broader system concerns, such as technical debt or scalability.
-Quality: FDD places a strong emphasis on maintaining high-quality standards throughout the development process, helping deliver reliable, bug-free software. | Rigid Structure: The process can sometimes feel rigid, especially if the project requires flexibility or changes to the feature list mid-development.
+**Increased Efficiency:** FDD breaks down development into smaller, manageable tasks, allowing teams to deliver software features more efficiently. | **Requires Significant Planning:** FDD needs careful upfront planning to create the feature list and model, which can take time.
+**Improved Team Coordination:** FDD ensures that all team members are aligned and on the same page, enhancing collaboration. | **May Not Be Suitable for Small Projects:** FDD is designed for large-scale projects, so it might be overkill for small teams or simple projects.
+**Customer Satisfaction:** The methodology focuses on delivering features that are valuable to the customer, ensuring their satisfaction. | **Feature-Centric:** Focusing primarily on features may sometimes overlook broader system concerns, such as technical debt or scalability.
+**Quality:** FDD places a strong emphasis on maintaining high-quality standards throughout the development process, helping deliver reliable, bug-free software. | **Rigid Structure:** The process can sometimes feel rigid, especially if the project requires flexibility or changes to the feature list mid-development.
 
