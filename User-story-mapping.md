@@ -1,6 +1,6 @@
 # Story Mapping in Agile – What Is (User) Story Mapping?
 
-Story Mapping or User Story Mapping is a technique used in product discovery: outlining a new product or a new feature for an existing product.
+_**Story Mapping**_ or _**User Story Mapping**_ is a technique used in product discovery: outlining a new product or a new feature for an existing product.
 
 The result is a Story Map: all the user stories arranged in functional groups. This helps you keep your eye on the big picture while also providing all the details of the whole application.
 
@@ -76,3 +76,29 @@ User story mapping can be beneficial for product managers who want to move fast 
 * **Limited utility:** Physical story maps made from sticky notes on a whiteboard are difficult to keep updated. The notes stop being sticky and fall off, whiteboards get cleaned and the work is lost, or iterations and releases get shipped without updates to the board. Additionally, story maps built in a single, physical location do not serve teams in other locations who cannot see them. This is why virtual whiteboarding is the choice for many teams.
 
 * **Re-work and redundancy:** Stories from a user story map typically need to be recreated in a flat backlog afterwards, such as a software development tool, in order for engineering teams to begin working on them. As a result, this exercise can make these folks feel that they are doing the same work twice. However, if you use Aha! software, the user stories on your user story map are connected to the real work that they represent.
+
+# Links to other Agile practices
+
+* **Backlog Refinement:** Story Mapping helps to prepare a better and more structured Product Backlog.
+
+* **Sprint Planning:** Story Mapping makes it easy to select stories for the next sprint.
+
+* **Release Planning:** Simplifies collection of releases based on business value and dependencies.
+
+* **Design Thinking / UX:** Story Map can be used in the empathy and prototyping phase.
+
+# When Story Map is especially useful
+
+* Launching a new product or major feature.
+
+* Reformatting a roadmap.
+
+* Merging several product lines.
+
+* Joint work with business stakeholders.
+
+# Conclusion
+
+_**User Story Mapping**_ is more than just a planning technique — it’s a powerful communication and discovery tool that aligns teams around a shared understanding of what truly matters to users. By visualizing the user journey and organizing work around real goals, teams avoid waste, build better MVPs, and stay focused on delivering meaningful value. Whether you're launching something new or evolving an existing product, story mapping helps you zoom out to see the big picture while staying grounded in user needs.
+
+As with any Agile tool, its success depends on how it's used: involve real users, keep your goals clear, and treat the story map as a living artifact. When done right, Story Mapping becomes a bridge between ideas and impact — turning sticky notes into user success.
